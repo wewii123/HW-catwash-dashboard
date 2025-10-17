@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <title>CatWash - รายได้รายวัน</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header class="header">
+    <div class="brand">
+      <div class="logo">CW</div>
+      <div>
+        <h1>CatWash</h1>
+        <p>Revenue Reports</p>
+      </div>
+    </div>
+    
+<nav class="navbar">
+  <a href="index.html" class="">Home หน้าหลัก</a>
+  <a href="machines.html" class="">Machines สถานะเครื่อง</a>
+  <a href="revenue.html" class="active">Revenue รายได้รายวัน</a>
+  <a href="branches.html" class="">Branches สาขา</a>
+  <a href="settings.html" class="">Settings ตั้งค่า</a>
+</nav>
+
+  </header>
+
+  <div class="container">
+    <div class="grid">
+      <div class="card col-12">
+        <h2>Daily Revenue - รายได้ต่อวัน (ตัวอย่าง)</h2>
+        <canvas id="revChart" height="140"></canvas>
+      </div>
+
+      <div class="card col-12">
+        <h2>Revenue Table - ตารางรายได้</h2>
+        <table class="table">
+          <thead><tr><th>วันที่</th><th>สาขา</th><th>รายได้ (฿)</th></tr></thead>
+          <tbody>
+            <tr><td>16 Oct 2025</td><td>บางกรวย</td><td>2,450</td></tr>
+            <tr><td>17 Oct 2025</td><td>บางบัวทอง</td><td>2,980</td></tr>
+            <tr><td>18 Oct 2025</td><td>เวตเกตบางใหญ่</td><td>3,120</td></tr>
+            <tr><td>19 Oct 2025</td><td>บางกรวย</td><td>2,850</td></tr>
+            <tr><td>20 Oct 2025</td><td>บางบัวทอง</td><td>3,400</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">© 2025 CatWash</footer>
+  <script src="assets/js/scripts.js"></script>
+</body>
+</html>

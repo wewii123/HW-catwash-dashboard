@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <title>CatWash Dashboard - หน้าหลัก</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header class="header">
+    <div class="brand">
+      <div class="logo">CW</div>
+      <div>
+        <h1>CatWash</h1>
+        <p>Fresh & Fashion Laundry</p>
+      </div>
+    </div>
+    
+<nav class="navbar">
+  <a href="index.html" class="active">Home หน้าหลัก</a>
+  <a href="machines.html" class="">Machines สถานะเครื่อง</a>
+  <a href="revenue.html" class="">Revenue รายได้รายวัน</a>
+  <a href="branches.html" class="">Branches สาขา</a>
+  <a href="settings.html" class="">Settings ตั้งค่า</a>
+</nav>
+
+  </header>
+
+  <div class="container">
+    <div class="grid">
+      <div class="card col-4">
+        <div class="kpi">
+          <div>
+            <div class="label">รายได้วันนี้ / Today</div>
+            <div class="value">฿4,700</div>
+          </div>
+          <div style="text-align:right">
+            <div class="label">Orders</div>
+            <div class="value">42</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card col-4">
+        <div class="kpi">
+          <div>
+            <div class="label">Machines Active</div>
+            <div class="value">6 / 10</div>
+          </div>
+          <div style="text-align:right">
+            <div class="label">Avg Turnaround</div>
+            <div class="value">24 ชม.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card col-4">
+        <div class="kpi">
+          <div>
+            <div class="label">Branches</div>
+            <div class="value">3</div>
+          </div>
+          <div style="text-align:right">
+            <div class="label">Active Deliveries</div>
+            <div class="value">5</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card col-8">
+        <h2>Revenue (7 days) - รายได้ 7 วัน</h2>
+        <canvas id="revChart" height="120"></canvas>
+      </div>
+
+      <div class="card col-4">
+        <h2>Orders per Branch - ออเดอร์ต่อสาขา</h2>
+        <canvas id="branchChart" height="180"></canvas>
+      </div>
+
+      <div class="card col-6">
+        <h2>Service Mix - สัดส่วนบริการ</h2>
+        <canvas id="serviceChart" height="180"></canvas>
+      </div>
+
+      <div class="card col-6">
+        <h2>Latest Notes - ประกาศ</h2>
+        <ul style="line-height:1.7;margin-top:8px;">
+          <li>20 Oct 2025: New seasonal design launched 🎨</li>
+          <li>โปรโมชัน: รับส่วนลด 15% เมื่อส่งซักครบ 600 บาท</li>
+          <li>สาขาใหม่: เวตเกตบางใหญ่ เริ่มให้บริการแล้ว</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+
+  <footer class="footer">© 2025 CatWash — Fresh & Fashion Laundry</footer>
+
+  <script src="assets/js/scripts.js"></script>
+</body>
+</html>
